@@ -1,6 +1,6 @@
 /* Funcionamiento sin conexión: la app, las portadas y lo ya visto
    (mapas, fuentes) quedan guardados para usarse sin internet. */
-const VERSION = 'v20';
+const VERSION = 'v21';
 const CORE = `core-${VERSION}`;
 const RUNTIME = `runtime-${VERSION}`;
 const TILES = 'tiles-v1';

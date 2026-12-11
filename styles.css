@@ -166,7 +166,7 @@ body[data-mode="dark"] #bg .shade { background: linear-gradient(180deg, rgba(0,0
 .home .gap { display: none; }
 .feat { order: 4; }
 @media (max-width: 979px) { .home .feat { margin-top: 26px; } }
-.home .today { order: 5; }
+.today-card { order: 5; }
 .acts { order: 6; }
 .rates { order: 7; }
 .squares { order: 8; }
@@ -295,15 +295,14 @@ body[data-mode="dark"] #bg .shade { background: linear-gradient(180deg, rgba(0,0
 .player .knob.solid .ico.fill { fill: currentColor; stroke: none; }
 
 /* Hoy */
-.today { padding: 16px 18px; }
-.cd.today { padding: 0; }
-.today .label { display: flex; align-items: center; gap: 8px; }
-.today .label i { width: 8px; height: 8px; border-radius: 50%; background: #2f8a55; animation: live 1.8s infinite; }
+.today-card { padding: 16px 18px; }
+.today-card .label { display: flex; align-items: center; gap: 8px; }
+.today-card .label i { width: 8px; height: 8px; border-radius: 50%; background: #2f8a55; animation: live 1.8s infinite; }
 @keyframes live { 0% { box-shadow: 0 0 0 0 rgba(47,138,85,.6); } 70%, 100% { box-shadow: 0 0 0 9px rgba(47,138,85,0); } }
-.today h3 { font-size: 1.25rem; margin-top: 6px; }
-.today ul { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; }
-.today li { display: flex; gap: 10px; align-items: center; font-size: .88rem; }
-.today li b { font-variant-numeric: tabular-nums; min-width: 44px; color: var(--accent); }
+.today-card h3 { font-size: 1.25rem; margin-top: 6px; }
+.today-card ul { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; }
+.today-card li { display: flex; gap: 10px; align-items: center; font-size: .88rem; }
+.today-card li b { font-variant-numeric: tabular-nums; min-width: 44px; color: var(--accent); }
 
 /* Nuestro camino: postales que se deslizan */
 .sec-head { padding: 0 18px; }
@@ -1060,7 +1059,7 @@ body.glass .page .hearts button.on { color: #ff6f8e; }
   .home.has-today { grid-template-areas: "hello count" "today today" "feat acts" "road road" "map rates" "map fin" "sq next" "sq player"; }
   .home .side { display: contents; }
   .home .gap { display: none; }
-  .hello { grid-area: hello; align-self: center; } .count { grid-area: count; width: 100%; } .today { grid-area: today; }
+  .hello { grid-area: hello; align-self: center; } .count { grid-area: count; width: 100%; } .today-card { grid-area: today; }
   .feat { grid-area: feat; display: flex; flex-direction: column; } .feat .cta { margin-top: auto; }
   .acts { grid-area: acts; display: flex; flex-direction: column; } .acts .more-link { margin-top: auto; }
   .road { grid-area: road; } .rates { grid-area: rates; } .fin-w { grid-area: fin; }

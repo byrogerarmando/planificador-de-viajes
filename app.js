@@ -860,7 +860,7 @@
   function todayCard(t) {
     const items = todayItems(t);
     return `
-      <a class="clay today float rv" href="#/viaje/${t.id}" data-theme="${t.theme}">
+      <a class="clay today-card float rv" href="#/viaje/${t.id}" data-theme="${t.theme}">
         <div class="label"><i></i> Hoy en ${esc(t.name)}</div>
         <h3>${items.length ? plural(items.length, 'cosa en el plan', 'cosas en el plan') : 'Día libre para improvisar'}</h3>
         ${items.length ? `<ul>${items.slice(0, 4).map((it) => `<li><b>${esc(it.time || '—')}</b><span>${esc(it.title)}</span></li>`).join('')}</ul>` : ''}
