@@ -1,0 +1,20 @@
+# Copias que publicar.cmd genera desde la raíz (solo se guardan los archivos propios de Cloudflare)
+publicar/*
+!publicar/_worker.js
+!publicar/_headers
+
+# Herramientas y paquetes
+.wrangler/
+node_modules/
+*.zip
+
+# Material privado que no forma parte de la web
+referencias de diseño/
+IMG_*
+*.HEIC
+*.heic
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini

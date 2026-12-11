@@ -1,0 +1,11 @@
+{
+  "name": "Nuestros viajes",
+  "short_name": "Viajes",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#efebe4",
+  "theme_color": "#efebe4",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
