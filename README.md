@@ -57,3 +57,7 @@ Para compartir el plan entre teléfonos: **Ajustes → Crear nuestro espacio com
 ## Créditos
 
 Mapas © OpenStreetMap, imágenes satelitales © Esri, clima de Open-Meteo, tasas de DolarApi, Binance P2P, datos.gov.co y ExchangeRate-API. Foto de fondo: Punta Aguirre, Mochima (CC0).
+
+## Licencia
+
+MIT: puedes usarla, modificarla y compartirla libremente. Mira el archivo `LICENSE`.
